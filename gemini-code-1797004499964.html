@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframes Desktop - Explora Perú</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Barra auxiliar solo para saltar entre pantallas en la presentación -->
+    <nav class="wireframe-switcher">
+        <span>Navegación de Prototipo (Wireframes):</span>
+        <a href="#pantalla-1">1. Diferentes Edades</a>
+        <a href="#pantalla-2">2. Capacidades Económicas</a>
+        <a href="#pantalla-3">3. Condición Física y Exp. Digital</a>
+    </nav>
+
+    <!-- =========================================================
+         PANTALLA 1: SEGMENTO DIFERENTES EDADES
+         ========================================================= -->
+    <section id="pantalla-1" class="wireframe-container">
+        <div class="screen-badge">PANTALLA 1 — Público Objetivo: Diferentes Edades</div>
+
+        <!-- HEADER COMÚN -->
+        <header class="main-header">
+            <div class="brand-title">EXPLORA PERÚ</div>
+            <div class="header-icons">
+                <div class="icon-box" title="Inicio">
+                    <!-- Icono Casita -->
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 10.5L12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V10.5z"/>
+                    </svg>
+                </div>
+                <div class="icon-box" title="Configuración">
+                    <!-- Icono 3 líneas -->
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </div>
+            </div>
+        </header>
+
+        <!-- BARRA DE BÚSQUEDA + SELECTOR DE EDAD -->
+        <div class="search-row">
+            <div class="search-input-box">
+                <span>🔍 Buscar destino en Perú...</span>
+            </div>
+            <div class="age-selector-btn">
+                <span>Rango de edad: <strong>[ > 18 años ]</strong> / <strong>[ > 50 años ]</strong> ▾</span>
+            </div>
+        </div>
+
+        <!-- CONTENIDO PRINCIPAL PANTALLA 1 -->
+        <main class="main-layout">
+            <!-- Columna Izquierda: 3 Espacios para imágenes de lugares -->
+            <div class="content-left">
+                <div class="cards-grid-3">
+                    <!-- Tarjeta 1 -->
+                    <article class="place-card">
+                        <div class="wireframe-img-box">
+                            <span>[ IMG LUGAR 1 ]</span>
+                        </div>
+                        <div class="place-tags">
+                            <p><strong>Bioma:</strong> Bosque Nublado</p>
+                            <p><strong>Fauna:</strong> Oso de anteojos, aves</p>
+                            <p><strong>Transporte:</strong> Bus turístico</p>
+                            <p><strong>Apto niños:</strong> Sí (Rutas cortas)</p>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta 2 -->
+                    <article class="place-card">
+                        <div class="wireframe-img-box">
+                            <span>[ IMG LUGAR 2 ]</span>
+                        </div>
+                        <div class="place-tags">
+                            <p><strong>Bioma:</strong> Costa / Desierto</p>
+                            <p><strong>Fauna:</strong> Lobos marinos, pingüinos</p>
+                            <p><strong>Transporte:</strong> Bus / Bote</p>
+                            <p><strong>Apto niños:</strong> Sí (Familiar)</p>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta 3 -->
+                    <article class="place-card">
+                        <div class="wireframe-img-box">
+                            <span>[ IMG LUGAR 3 ]</span>
+                        </div>
+                        <div class="place-tags">
+                            <p><strong>Bioma:</strong> Valle Interandino</p>
+                            <p><strong>Fauna:</strong> Llamas, alpacas</p>
+                            <p><strong>Transporte:</strong> Avión + Van</p>
+                            <p><strong>Apto niños:</strong> Sí (Con descanso)</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Columna Derecha (Debajo de la casita): Lista de filtros con X o vacío -->
+            <aside class="sidebar-right">
+                <h3>Filtros de Viaje</h3>
+                <ul class="checklist-wireframe">
+                    <li><span>Frío</span> <span class="checkbox-wf"></span></li>
+                    <li><span>Cálido</span> <span class="checkbox-wf checked">X</span></li>
+                    <li><span>Insectos</span> <span class="checkbox-wf"></span></li>
+                    <li><span>Niños</span> <span class="checkbox-wf checked">X</span></li>
+                    <li><span>Abuelos</span> <span class="checkbox-wf checked">X</span></li>
+                    <li><span>Avión</span> <span class="checkbox-wf"></span></li>
+                    <li><span>Bus</span> <span class="checkbox-wf checked">X</span></li>
+                </ul>
+            </aside>
+        </main>
+
+        <!-- FOOTER COMÚN -->
+        <footer class="main-footer">
+            <div class="footer-logo">
+                <div class="logo-placeholder">[ LOGO ]</div>
+                <span>EXPLORA PERÚ</span>
+            </div>
+            <div class="footer-links">
+                <span>Licencias</span>
+                <span>Números</span>
+                <span>Reserva</span>
+            </div>
+        </footer>
+    </section>
+
+
+    <!-- =========================================================
+         PANTALLA 2: SEGMENTO DIFERENTES CAPACIDADES ECONÓMICAS
+         ========================================================= -->
+    <section id="pantalla-2" class="wireframe-container">
+        <div class="screen-badge">PANTALLA 2 — Público Objetivo: Diferentes Capacidades Económicas</div>
+
+        <!-- HEADER COMÚN -->
+        <header class="main-header">
+            <div class="brand-title">EXPLORA PERÚ</div>
+            <div class="header-icons">
+                <div class="icon-box" title="Inicio">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 10.5L12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V10.5z"/>
+                    </svg>
+                </div>
+                <div class="icon-box" title="Configuración">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </div>
+            </div>
+        </header>
+
+        <!-- BARRA DE BÚSQUEDA CON TEXTO "CASCADA DE GOCTA" -->
+        <div class="search-row">
+            <div class="search-input-box active-search">
+                <span>🔍 Cascada de Gocta</span>
+            </div>
+        </div>
+
+        <!-- CONTENIDO PRINCIPAL PANTALLA 2 -->
+        <main class="main-layout">
+            <!-- Columna Izquierda: Resultados con cuadrícula 2x2 + info + estrellas -->
+            <div class="content-left">
+                
+                <!-- RESULTADO 1: 2.5 ESTRELLAS -->
+                <div class="economic-result-card">
+                    <div class="gallery-and-stars">
+                        <!-- Cuadro 2x2 de imágenes -->
+                        <div class="grid-2x2">
+                            <div class="mini-img">[ IMG 1 ]</div>
+                            <div class="mini-img">[ IMG 2 ]</div>
+                            <div class="mini-img">[ IMG 3 ]</div>
+                            <div class="mini-img">[ IMG 4 ]</div>
+                        </div>
+                        <!-- 5 Estrellas: 2 llenas y media -->
+                        <div class="stars-row" title="2.5 de 5 estrellas">
+                            <span class="star full">★</span>
+                            <span class="star full">★</span>
+                            <span class="star half">★</span>
+                            <span class="star empty">★</span>
+                            <span class="star empty">★</span>
+                            <span class="star-label">(2.5 / 5 Calidad)</span>
+                        </div>
+                    </div>
+
+                    <div class="result-info">
+                        <h3>Paquete Económico - Cascada de Gocta</h3>
+                        <p><strong>Precio:</strong> S/ 320.00</p>
+                        <p><strong>Tiempo:</strong> 2 días / 1 noche</p>
+                        <p><strong>Niños:</strong> Sí</p>
+                        <p class="wireframe-desc">Incluye transporte local compartido y caminata guiada básica.</p>
+                    </div>
+                </div>
+
+                <!-- RESULTADO 2: 4 ESTRELLAS LLENAS -->
+                <div class="economic-result-card">
+                    <div class="gallery-and-stars">
+                        <!-- Cuadro 2x2 de imágenes -->
+                        <div class="grid-2x2">
+                            <div class="mini-img">[ IMG 1 ]</div>
+                            <div class="mini-img">[ IMG 2 ]</div>
+                            <div class="mini-img">[ IMG 3 ]</div>
+                            <div class="mini-img">[ IMG 4 ]</div>
+                        </div>
+                        <!-- 5 Estrellas: 4 llenas -->
+                        <div class="stars-row" title="4 de 5 estrellas">
+                            <span class="star full">★</span>
+                            <span class="star full">★</span>
+                            <span class="star full">★</span>
+                            <span class="star full">★</span>
+                            <span class="star empty">★</span>
+                            <span class="star-label">(4.0 / 5 Calidad)</span>
+                        </div>
+                    </div>
+
+                    <div class="result-info">
+                        <h3>Paquete Confort - Cascada de Gocta</h3>
+                        <p><strong>Precio:</strong> S/ 500.00</p>
+                        <p><strong>Tiempo:</strong> 3 días / 2 noches</p>
+                        <p><strong>Niños:</strong> Sí</p>
+                        <p class="wireframe-desc">Incluye hospedaje con vista a la catarata, traslados privados y alimentación.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Columna Derecha (Debajo de la casita): Control de Presupuesto 0 a 3000 soles -->
+            <aside class="sidebar-right">
+                <h3>Presupuesto (Soles)</h3>
+                
+                <div class="budget-control-box">
+                    <div class="min-max-inputs">
+                        <div class="input-group">
+                            <label>Mínimo</label>
+                            <input type="text" value="S/ 0" readonly>
+                        </div>
+                        <div class="input-group">
+                            <label>Máximo</label>
+                            <input type="text" value="S/ 3000" readonly>
+                        </div>
+                    </div>
+
+                    <!-- Barra deslizante simulando selección en 500 soles -->
+                    <div class="slider-wrapper">
+                        <div class="slider-track">
+                            <!-- 500 de 3000 equivale al 16.6% -->
+                            <div class="slider-fill" style="width: 17%;"></div>
+                            <div class="slider-thumb" style="left: 17%;"></div>
+                        </div>
+                        <div class="slider-limits">
+                            <span>S/ 0</span>
+                            <span>S/ 3000</span>
+                        </div>
+                    </div>
+
+                    <div class="selected-budget-badge">
+                        Elegido: <strong>500 soles</strong>
+                    </div>
+                </div>
+            </aside>
+        </main>
+
+        <!-- FOOTER COMÚN -->
+        <footer class="main-footer">
+            <div class="footer-logo">
+                <div class="logo-placeholder">[ LOGO ]</div>
+                <span>EXPLORA PERÚ</span>
+            </div>
+            <div class="footer-links">
+                <span>Licencias</span>
+                <span>Números</span>
+                <span>Reserva</span>
+            </div>
+        </footer>
+    </section>
+
+
+    <!-- =========================================================
+         PANTALLA 3: CONDICIONES FÍSICAS Y EXPERIENCIA DIGITAL
+         ========================================================= -->
+    <section id="pantalla-3" class="wireframe-container">
+        <div class="screen-badge">PANTALLA 3 — Público Objetivo: Condiciones Físicas y Experiencia Digital</div>
+
+        <!-- HEADER COMÚN -->
+        <header class="main-header">
+            <div class="brand-title">EXPLORA PERÚ</div>
+            <div class="header-icons">
+                <div class="icon-box" title="Inicio">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 10.5L12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V10.5z"/>
+                    </svg>
+                </div>
+                <div class="icon-box" title="Configuración">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </div>
+            </div>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL PANTALLA 3: PERFIL DE VIAJERO -->
+        <main class="profile-layout">
+            <div class="profile-header-bar">
+                <h2>Perfil del Viajero — Adaptación Física y Digital</h2>
+                <button class="add-member-btn">+ Agregar otro integrante</button>
+            </div>
+
+            <!-- Tarjeta Principal de Perfil -->
+            <div class="profile-card">
+                <!-- Columna de Datos Personales -->
+                <div class="profile-form-grid">
+                    <div class="field-box">
+                        <label>Peso (kg):</label>
+                        <div class="wireframe-field">72 kg</div>
+                    </div>
+
+                    <div class="field-box">
+                        <label>Altura (cm):</label>
+                        <div class="wireframe-field">170 cm</div>
+                    </div>
+
+                    <div class="field-box">
+                        <label>Edad:</label>
+                        <div class="wireframe-field">64 años</div>
+                    </div>
+
+                    <div class="field-box">
+                        <label>Condición de Movimiento:</label>
+                        <div class="wireframe-field">Movilidad moderada / Sin pendientes fuertes</div>
+                    </div>
+
+                    <div class="field-box full-width">
+                        <label>¿Tiene experiencia digital (uso de apps/mapas)?</label>
+                        <div class="radio-wireframe-group">
+                            <span class="radio-opt"><span class="box-check"></span> Sí</span>
+                            <span class="radio-opt"><span class="box-check checked">X</span> No (Requiere guía asistida)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Imagen de identificación -->
+                <div class="profile-photo-area">
+                    <div class="avatar-wireframe">
+                        <svg viewBox="0 0 24 24" width="64" height="64" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="8" r="4"/>
+                            <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+                        </svg>
+                        <span>[ FOTO DE IDENTIFICACIÓN ]</span>
+                    </div>
+                    <button class="upload-photo-btn">Subir / Cambiar Foto</button>
+                </div>
+            </div>
+
+            <!-- Bloque para Agregar Otro Integrante -->
+            <div class="profile-card secondary-member">
+                <div class="member-badge">Integrante Adicional #2 (En edición)</div>
+                <div class="profile-form-grid">
+                    <div class="field-box">
+                        <label>Peso (kg):</label>
+                        <div class="wireframe-field placeholder">[ Ingresar peso ]</div>
+                    </div>
+
+                    <div class="field-box">
+                        <label>Altura (cm):</label>
+                        <div class="wireframe-field placeholder">[ Ingresar altura ]</div>
+                    </div>
+
+                    <div class="field-box">
+                        <label>Edad:</label>
+                        <div class="wireframe-field placeholder">[ Ingresar edad ]</div>
+                    </div>
+
+                    <div class="field-box">
+                        <label>Condición de Movimiento:</label>
+                        <div class="wireframe-field placeholder">[ Ej. Silla de ruedas / Normal ]</div>
+                    </div>
+
+                    <div class="field-box full-width">
+                        <label>¿Tiene experiencia digital?</label>
+                        <div class="radio-wireframe-group">
+                            <span class="radio-opt"><span class="box-check"></span> Sí</span>
+                            <span class="radio-opt"><span class="box-check"></span> No</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-photo-area">
+                    <div class="avatar-wireframe">
+                        <span>[ FOTO INTEGRANTE 2 ]</span>
+                    </div>
+                    <button class="upload-photo-btn">+ Añadir Foto</button>
+                </div>
+            </div>
+        </main>
+
+        <!-- FOOTER COMÚN -->
+        <footer class="main-footer">
+            <div class="footer-logo">
+                <div class="logo-placeholder">[ LOGO ]</div>
+                <span>EXPLORA PERÚ</span>
+            </div>
+            <div class="footer-links">
+                <span>Licencias</span>
+                <span>Números</span>
+                <span>Reserva</span>
+            </div>
+        </footer>
+    </section>
+
+</body>
+</html>
